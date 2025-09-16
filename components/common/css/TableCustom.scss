@@ -1,0 +1,32 @@
+.table-custom {
+    @apply w-full text-left border-collapse table-auto;
+  
+    thead {
+      background-color: hsl(var(--table-custom-head-background-color-base));
+      @apply sticky top-0 z-10;
+  
+      th {
+        font-size: var(--table-custom-head-title-size-base);
+        line-height: var(--table-custom-head-title-heiht-base);
+        color: var(--table-custom-head-title-color-base);
+        @apply border-b p-3 font-semibold whitespace-nowrap leading-none;
+      }
+    }
+  
+    tbody {
+      @apply overflow-auto max-h-full flex-grow;
+  
+      tr {
+        font-size: var(--table-custom-body-title-size-base);
+        line-height: var(--table-custom-body-title-heiht-base);  
+        td {
+          @apply p-2;
+        }
+      }
+    }
+  }
+  
+  .table-pagination {
+    @apply flex items-center justify-center text-center sticky bottom-0 bg-white w-full border;
+  }
+  

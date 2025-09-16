@@ -1,0 +1,13 @@
+.notification-quantity {
+    font-size: 0.7rem;
+    font-weight: bolder;
+    @apply absolute top-0 right-[-1px] border rounded w-4 h-4 bg-blue-900 text-white flex items-center justify-center;
+}
+
+.notification-menu-dropdown {
+    @apply absolute right-0 w-64 bg-white shadow-lg rounded-lg border z-10;
+
+    .contain-body {
+        @apply max-h-96 overflow-y-auto p-2;
+    }
+}

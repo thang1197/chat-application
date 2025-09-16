@@ -1,0 +1,172 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer utilities {
+  .clip-path-left {
+    clip-path: polygon(100% 0, 0 50%, 100% 100%);
+    /* Right-facing triangle */
+  }
+
+  .clip-path-right {
+    clip-path: polygon(0 0, 0% 100%, 100% 50%);
+    /* Left-facing triangle */
+  }
+}
+
+:root {
+  --primary-color: 178.3, 100%, 21%;
+  --secondary-color: #006b68;
+  --info-color: #006b68;
+  --danger-color: #006b68;
+  --warning-color: #006b68;
+
+  /* text */
+  --text-size-base: 0.8rem;
+  --text-line-height-base: 1.25rem;
+
+  /* collapsible panel */
+  --collapsible-panel-title-size-base: 1rem;
+  --collapsible-panel-title-height-base: 1.25rem;
+  --collapsible-panel-title-color-base: #ffff;
+  --collapsible-panel-title-background-color-base: var(--primary-color);
+
+  /* table custom */
+  --table-custom-head-title-size-base: 0.8rem;
+  --table-custom-head-title-height-base: 1.25rem;
+  --table-custom-head-title-color-base: #ffff;
+  --table-custom-head-background-color-base: var(--primary-color);
+
+  --table-custom-body-title-size-base: 0.8rem;
+  --table-custom-body-title-height-base: 1.25rem;
+  --table-custom-body-title-color-base: #ffff;
+  --table-custom-body-background-color-base: var(--primary-color);
+
+  /* light */
+  --text-base-color: black;
+  --background-primary-color: 0, 0%, 100%;
+}
+
+html.dark {
+  --primary-color: 178.3, 100%, 17%;
+  --secondary-color: #006b68;
+  --info-color: #006b68;
+  --danger-color: #006b68;
+  --warning-color: #006b68;
+
+  --background-primary-color: 217.2, 32.6%, 17.5%;
+  --text-base-color: #ffffff;
+
+  /* collapsible panel */
+  --collapsible-panel-title-color-base: #ffff;
+  --collapsible-panel-title-background-color-base: var(--primary-color);
+
+  /* table custom */
+  --table-custom-head-title-color-base: #ffff;
+  --table-custom-head-background-color-base: var(--primary-color);
+
+  --table-custom-body-title-color-base: #ffff;
+  --table-custom-body-background-color-base: var(--primary-color);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primaryColor: #37d508;
+  }
+}
+
+/* @layer components {
+  .dark-mode {
+    @apply dark:bg-skin-primary;
+    @apply dark:text-color-base;
+  }
+} */
+
+
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 20% 33%;
+    --card: 183 100% 97%;
+    --card-foreground: 215 20% 33%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 20% 33%;
+    --primary: 197 55% 25%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 92% 34%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 54 95% 96%;
+    --muted-foreground: 215 20% 33%;
+    --accent: 45 92% 34%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 347 74% 41%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 0 0% 100%;
+    --ring: 197 55% 25% / 0.5;
+    --chart-1: 51 97% 55%;
+    --chart-2: 45 96% 60%;
+    --chart-3: 36 95% 51%;
+    --chart-4: 32 95% 45%;
+    --chart-5: 33 84% 36%;
+    --radius: 0.5rem;
+    --sidebar: 0 0% 100%;
+    --sidebar-foreground: 215 20% 33%;
+    --sidebar-primary: 197 55% 25%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 92% 34%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 197 55% 25% / 0.5;
+  }
+
+  .dark {
+    --background: 222 47% 13%;
+    --foreground: 214 32% 91%;
+    --card: 222 36% 18%;
+    --card-foreground: 214 32% 91%;
+    --popover: 222 36% 18%;
+    --popover-foreground: 214 32% 91%;
+    --primary: 199 90% 54%;
+    --primary-foreground: 222 47% 13%;
+    --secondary: 48 96% 53%;
+    --secondary-foreground: 222 47% 13%;
+    --muted: 215 25% 27%;
+    --muted-foreground: 213 19% 72%;
+    --accent: 48 96% 53%;
+    --accent-foreground: 222 47% 13%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 25% 27%;
+    --input: 222 36% 18%;
+    --ring: 199 90% 54% / 0.5;
+    --chart-1: 51 97% 55%;
+    --chart-2: 45 96% 60%;
+    --chart-3: 36 95% 51%;
+    --chart-4: 32 95% 45%;
+    --chart-5: 33 84% 36%;
+    --sidebar: 222 47% 13%;
+    --sidebar-foreground: 214 32% 91%;
+    --sidebar-primary: 199 90% 54%;
+    --sidebar-primary-foreground: 222 47% 13%;
+    --sidebar-accent: 48 96% 53%;
+    --sidebar-accent-foreground: 222 47% 13%;
+    --sidebar-border: 215 25% 27%;
+    --sidebar-ring: 199 90% 54% / 0.5;
+  }
+
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
